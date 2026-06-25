@@ -1,0 +1,7 @@
+{
+  "name": "telosmancy-relay",
+  "version": "1.0.0",
+  "main": "relay.js",
+  "engines": { "node": "20" },
+  "scripts": { "start": "node relay.js" }
+}
